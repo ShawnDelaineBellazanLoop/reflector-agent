@@ -1,19 +1,60 @@
 {
-  "intent": "REPLACE: raw user or system intent",
-  "cycle_id": "CycleQ-20260618-TEMP",
+  "cycle_id": "CycleQ-TEMP-{{timestamp}}",
   "loop": 1,
   "max_loops": 3,
-  "current_phase": "init",
-  "reflector_verdict": null,
-  "type1_action_requested": false,
-  "hil_token": null,
-  "constraints_active": [],
-  "domain_map": {
-    "planner": "Plan Action",
-    "maker": "Execute Task",
-    "checker": "Verify Success",
-    "reflector": "Review Outcome",
-    "hil": "Escalate to Human"
+  "intent": "REPLACE: original intent",
+  "subject_agent": "REPLACE: git-agent | filesystem-agent | mcp-agent | null",
+  "domain_config": {
+    "domain_actions": {
+      "REPLACE_action_key": "REPLACE: runtime binding description"
+    },
+    "type1_actions": ["REPLACE_action_key"],
+    "type2_actions": [],
+    "atomicity_rule": "REPLACE: domain-specific definition"
   },
+  "planner_frame": {
+    "cycle_id": "CycleQ-TEMP-{{timestamp}}",
+    "loop": 1,
+    "planner_certified": true,
+    "steps": [
+      {
+        "step": 1,
+        "description": "REPLACE: atomic action description",
+        "domain_action": "REPLACE_action_key",
+        "domain_action_type": "TYPE2",
+        "params": {},
+        "risk": "LOW",
+        "requires_hil": false,
+        "artifact": "REPLACE: expected output identifier"
+      }
+    ]
+  },
+  "maker_frame": {
+    "cycle_id": "CycleQ-TEMP-{{timestamp}}",
+    "loop": 1,
+    "maker_succeeded": true,
+    "step_results": [
+      {
+        "step": 1,
+        "domain_action": "REPLACE_action_key",
+        "domain_action_type": "TYPE2",
+        "description": "REPLACE: what was done",
+        "result": "REPLACE: output or confirmation",
+        "artifact": "REPLACE: artifact identifier or null",
+        "error": null
+      }
+    ],
+    "artifacts_produced": ["REPLACE: artifact identifier"]
+  },
+  "checker_frame": {
+    "cycle_id": "CycleQ-TEMP-{{timestamp}}",
+    "loop": 1,
+    "checker_verdict": "PASS",
+    "findings": [],
+    "pass_count": 1,
+    "fail_count": 0,
+    "hil_required": false
+  },
+  "constraints_active": [],
   "context": {}
 }

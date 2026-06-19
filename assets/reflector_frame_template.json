@@ -1,0 +1,23 @@
+{
+  "cycle_id": "CycleQ-{{timestamp}}",
+  "loop": 1,
+  "o_mode": "OUTPUT",
+  "cycle_policy": "ITERATIVE",
+  "subject_agent": "REPLACE: agent name or null",
+  "reflector_verdict": "ACCEPT",
+  "suggest_o_mode": null,
+  "earned_constraints": [],
+  "ec_generated": false,
+  "training_example": {
+    "cycle_id": "CycleQ-{{timestamp}}",
+    "subject_agent": "REPLACE: agent name or null",
+    "intent": "REPLACE: original intent",
+    "planner_summary": "REPLACE: what was planned",
+    "maker_outcome": "REPLACE: what was executed",
+    "checker_verdict": "PASS",
+    "reflector_verdict": "ACCEPT",
+    "lesson": "REPLACE: what the system should do differently next time"
+  },
+  "notes": [],
+  "cycle_id_self": "CycleQ-REFLECTOR-{{hex8}}"
+}

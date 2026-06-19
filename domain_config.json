@@ -1,0 +1,32 @@
+{
+  "agent": "reflector-agent",
+  "version": "4.5.0",
+  "phase": "reflector",
+  "domain": "reflection",
+  "atomicity_rule": "Each reflection produces one verdict and one training example. An EarnedConstraint is generated only when the EC trigger threshold is met.",
+  "phase_labels": {
+    "open": "reflector-open",
+    "plan": "reflector-plan",
+    "make": "reflector-issue-verdict",
+    "check": "reflector-verify",
+    "reflect": "reflector-reflect",
+    "close": "reflector-close"
+  },
+  "domain_actions": {
+    "issue_verdict": "ACCEPT | RETRY | ESCALATE based on CheckerFrame findings (REFLECT-001)",
+    "generate_ec": "Write EarnedConstraint to references/constraints.md (REFLECT-002)",
+    "produce_training_example": "Write structured {subject_agent, input, output, lesson} record (REFLECT-003)",
+    "suggest_o_mode": "Annotate cycle_policy recommendation for Orchestrator on RETRY (REFLECT-004)",
+    "flag_domain_action_failure": "Generate EC for CHECK-007 domain_action discipline failures (REFLECT-006)"
+  },
+  "type1_actions": [],
+  "type2_actions": [
+    "issue_verdict",
+    "generate_ec",
+    "produce_training_example",
+    "suggest_o_mode",
+    "flag_domain_action_failure"
+  ],
+  "verdict_values": ["ACCEPT", "RETRY", "ESCALATE"],
+  "ec_trigger_threshold": 2
+}
